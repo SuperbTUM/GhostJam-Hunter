@@ -20,7 +20,7 @@ The goal of this project is to identify **"Ghost Jams"** (Google reports traffic
 
 ### 2. Installation
 ```bash
-pip install requests litellm python-dotenv
+pip install -r requirements.txt
 ```
 
 ### 3. Setup
