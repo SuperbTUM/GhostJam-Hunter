@@ -1,3 +1,6 @@
 requests
 litellm
 python-dotenv
+scikit-learn
+pandas
+holidays

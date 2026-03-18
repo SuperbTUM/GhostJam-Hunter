@@ -12,6 +12,7 @@ CREATE TABLE IF NOT EXISTS traffic_audits (
     -- Data Points
     google_rating REAL,         -- The "Before" (Maps)
     sensor_congestion REAL,     -- TomTom speed-based %
+    is_holiday BOOLEAN,         -- Flag for US public holidays
     camera_description TEXT,    -- LLM vision summary
     
     -- LLM Judge Results
